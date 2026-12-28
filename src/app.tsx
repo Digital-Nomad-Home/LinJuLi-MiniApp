@@ -17,3 +17,16 @@ export default class App extends PureComponent<PropsWithChildren> {
     return <>{this.props.children}</>;
   }
 }
+
+import Transaction from './pages/transaction';
+
+const App = () => {
+  return (
+    <View>
+      <Text>Welcome to LinJuLi MiniApp</Text>
+      <Transaction />
+    </View>
+  );
+};
+
+export default App;
